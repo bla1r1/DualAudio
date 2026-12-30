@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+DualAudio.app/
+dist/
+.build/
+*.dSYM/
+*.o
